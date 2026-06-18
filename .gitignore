@@ -1,0 +1,23 @@
+# Model weights — too large for GitHub (~1.2 GB). Available on request.
+model.safetensors
+*.safetensors
+*.bin
+*.pth
+*.pt
+
+# HuggingFace cache
+.cache/
+**/.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
